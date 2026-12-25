@@ -1,4 +1,10 @@
-# pulseki
+<h1>
+  <a name="pulseki"></a>
+  <picture>
+    <source media="(max-width: 640px)" srcset="docs/brand/pulseki-compact.jpg">
+    <img src="docs/brand/pulseki.jpg" width="100%" alt="Pulseki — Take the pulse of a Mac.">
+  </picture>
+</h1>
 
 A Prometheus exporter for macOS. One small native binary with no runtime
 dependencies that exposes CPU, GPU, memory, storage, disk I/O, network,
@@ -15,7 +21,7 @@ and can also push them to Grafana Cloud or any OpenTelemetry endpoint.
 - **Small.** Under 500 KB on disk, 12 to 17 MB resident, well under 0.1% of a
   core at a 15 s interval.
 
-Documentation: [Configuration](#configuration) ·
+[**Quick start**](#quick-start) · [Configuration](#configuration) ·
 [Getting data out](#getting-data-out) · [Metrics reference](#metrics-reference) ·
 [Running a fleet over Tailscale](docs/fleet.md) · [Grafana dashboard](dashboards/pulseki.json) ·
 [Troubleshooting](#troubleshooting) ·
